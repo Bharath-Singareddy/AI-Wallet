@@ -1,0 +1,21 @@
+services:
+  wallet:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8765:8765"
+    env_file:
+      - .env
+    environment:
+      PORT: "8765"
+      TESSERACT_CMD: /usr/bin/tesseract
+    volumes:
+      - type: bind
+        source: ./data
+        target: /app/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: "no"

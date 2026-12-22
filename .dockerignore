@@ -1,0 +1,14 @@
+# Explicit allowlist: secrets, databases, archives and Git history never enter
+# the build context.
+**
+!Dockerfile
+!requirements.txt
+!server.py
+!receipt_tools.py
+!static/
+!static/index.html
+!static/app.js
+!static/style.css
+!static/login.html
+!static/login.js
+!static/login.css
