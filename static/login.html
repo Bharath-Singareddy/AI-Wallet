@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10243b"><title>AI Wallet · Sign in</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="login.css"></head>
+<body class="auth-body"><main class="auth-layout">
+<section class="auth-branding"><div class="auth-wordmark"><span class="auth-logo">◈</span> AI Wallet</div><div class="auth-story"><h1>Your money.<br>Your perspective.</h1><p>Understand where your money goes, one receipt at a time.</p><div class="auth-illustration" aria-hidden="true"><div class="illustration-top"><span>Monthly spending</span><span>↗</span></div><div class="illustration-value">$1,248.50</div><div class="illustration-caption">Sample dashboard</div><div class="mini-chart"><i style="height:42%"></i><i style="height:64%"></i><i style="height:53%"></i><i style="height:84%"></i><i style="height:72%"></i><i style="height:49%"></i><i style="height:65%"></i><i style="height:58%"></i></div><div class="illustration-divider"></div><div class="illustration-top"><span>Monthly budget</span><strong>62% used</strong></div><div class="mini-progress"><span></span></div></div></div><div class="auth-foot">Personal finance · Local workspace</div></section>
+<section class="auth-right"><div class="auth-card"><div class="auth-mobile-brand"><span class="auth-logo">◈</span> AI Wallet</div><h2 id="auth-title">Welcome back</h2><p id="auth-subtitle">Sign in to access your personal wallet.</p>
+<div class="auth-tabs" role="group" aria-label="Authentication mode"><button type="button" id="login-tab" class="selected" aria-pressed="true">Sign in</button><button type="button" id="register-tab" aria-pressed="false">Create account</button></div>
+<form id="auth-form">
+<label id="name-field" hidden>Full name<input name="name" autocomplete="name" maxlength="80" placeholder="Your name"></label>
+<label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
+<label>Password<div class="pass-wrap"><input name="password" id="password" type="password" autocomplete="current-password" required maxlength="256" placeholder="Enter your password"><button type="button" id="show-password" aria-label="Show password">Show</button></div></label>
+<label id="confirm-field" hidden>Confirm password<input name="confirmation" type="password" autocomplete="new-password" maxlength="256" placeholder="Re-enter your password"></label>
+<div id="import-field" hidden><label class="import-label"><input type="checkbox" name="import_legacy" checked><span>Import the existing wallet into the first account</span></label><small>Only the first account can import the previous local wallet. Otherwise it is retained as a backup.</small></div>
+<p id="auth-message" role="alert" hidden></p><button class="auth-submit" type="submit" id="auth-submit">Sign in</button>
+</form><p class="auth-note">Your wallet is stored locally on this computer. Your credentials are not sent to nrouter.</p></div></section>
+</main><script src="login.js" defer></script></body></html>
